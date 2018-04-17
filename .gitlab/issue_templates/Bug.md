@@ -23,17 +23,14 @@
 
 ## Version information
 <!--
- - which version of GTK+ you are using
- - what operating system and version
-  - for Linux, which distribution
- - if you built GTK+ yourself, the list of options used to configure the build
+ - Which version of GTK+ you are using
+ - What operating system and version
+  - For Linux, which distribution
+ - If you built GTK+ yourself, the list of options used to configure the build
 -->
 
 ## Additional information
 <!--
- - If the bug was a crash, the exact text that was printed out
-   when the crash occurred.
- - If the bug was a crash, attaching a stack trace obtained using
-   GDB is appreciated; follow the instructions on the wiki:
-   https://wiki.gnome.org/Community/GettingInTouch/Bugzilla/GettingTraces
+ - Screenshots or screen recordings are useful for visual errors
+ - Please report any warning or message printed on the terminal
 -->
