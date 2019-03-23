@@ -33,6 +33,7 @@
 #include <gtk/css/gtkcssenums.h>
 #include <gtk/css/gtkcssenumtypes.h>
 #include <gtk/css/gtkcsserror.h>
+#include <gtk/css/gtkcsslocation.h>
 
 #undef __GTK_CSS_H_INSIDE__
 
