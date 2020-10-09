@@ -22,6 +22,8 @@
 
 #include <gio/gio.h>
 
+#include "gtkatspicacheprivate.h"
+
 G_BEGIN_DECLS
 
 #define GTK_TYPE_AT_SPI_ROOT (gtk_at_spi_root_get_type())
@@ -33,5 +35,8 @@ gtk_at_spi_root_new (const char *bus_address);
 
 GDBusConnection *
 gtk_at_spi_root_get_connection (GtkAtSpiRoot *self);
+
+GtkAtSpiCache *
+gtk_at_spi_root_get_cache (GtkAtSpiRoot *self);
 
 G_END_DECLS
