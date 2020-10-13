@@ -36,4 +36,7 @@ gtk_at_spi_create_context (GtkAccessibleRole  accessible_role,
 const char *
 gtk_at_spi_context_get_context_path (GtkAtSpiContext *self);
 
+GVariant *
+gtk_at_spi_context_to_ref (GtkAtSpiContext *self);
+
 G_END_DECLS
