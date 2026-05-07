@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "GTK",
+        "License": "LGPL-2.1-or-later;Apache-2.0;Apache-2.0",
+        "License File": "COPYING;gtk/roaring/COPYING;gtk/timsort/COPYING",
+        "Version Number": "40ebed3a03aef096addc0af09fec4ec529d882a0",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://gitlab.gnome.org/GNOME/gtk.git@40ebed3a03aef096addc0af09fec4ec529d882a0",
+        "Description": "第三方软件GTK，跨平台图形用户界面工具包"
+    }
+]
